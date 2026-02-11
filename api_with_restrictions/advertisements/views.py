@@ -32,3 +32,5 @@ class AdvertisementViewSet(ModelViewSet):
             return [IsAuthenticated()]
 
         return [IsAuthenticated(), IsOwnerOrReadOnly()]
+
+
